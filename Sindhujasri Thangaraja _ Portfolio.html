@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<!-- saved from url=(0045)file:///C:/Users/sneha/Desktop/portfolio.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sindhujasri Thangaraja | Portfolio</title>
+  <link href="./Sindhujasri Thangaraja _ Portfolio_files/bootstrap.min.css" rel="stylesheet">
+  <link href="./Sindhujasri Thangaraja _ Portfolio_files/bootstrap-icons.css" rel="stylesheet">
+  <link href="./Sindhujasri Thangaraja _ Portfolio_files/css2" rel="stylesheet">
+  <style>
+    :root{
+      --purple:#7b2cbf;        /* royal purple */
+      --purple-dark:#5a189a;   /* deep purple */
+      --orange:#ff7a18;        /* vivid orange */
+      --orange-dark:#e66a00;   /* darker orange */
+      --bg1:#2a0240;           /* background base */
+      --glass: rgba(255,255,255,0.75);
+      --shadow: 0 12px 40px rgba(0,0,0,0.25);
+    }
+
+    /* Animated purple ? orange gradient background */
+    body{
+      font-family:'Poppins',sans-serif;
+      color:#222;
+      background: linear-gradient(120deg, #2a0240, #3b0a57, #4c0c6b, #7b2cbf, #ff7a18, #ff9e3d);
+      background-size: 300% 300%;
+      animation: bgshift 20s ease infinite;
+      min-height:100vh;
+    }
+    @keyframes bgshift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+
+    /* Header / Navbar */
+    header{
+      position:sticky; top:0; z-index:1000;
+      backdrop-filter: blur(10px);
+      background: linear-gradient(90deg, rgba(123,44,191,0.9), rgba(255,122,24,0.9));
+      box-shadow: var(--shadow);
+    }
+    .brand{font-weight:800; letter-spacing:.5px; color:#fff}
+    .brand span{color:#ffe7d1}
+    .nav-link{ color:#fff !important; font-weight:600; margin:0 .35rem }
+    .nav-link:hover{ text-decoration:underline; }
+
+    /* Section wrappers */
+    section{ padding:72px 0 }
+    .glass{
+      background: var(--glass);
+      border-radius: 22px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(8px);
+      padding: 2rem;
+    }
+
+    /* Headings */
+    h2.section-title{
+      font-weight:800; text-align:center; margin-bottom:1rem; color:#280a3c
+    }
+    .section-sub{ text-align:center; margin-bottom:1.5rem; color:#4b2b61 }
+
+    /* Avatar */
+    .avatar{ width:180px; height:180px; border-radius:50%; object-fit:cover; border:6px solid #fff; box-shadow: var(--shadow); transition:transform .25s }
+    .avatar:hover{ transform:scale(1.04) rotate(-1.5deg) }
+
+    /* Chips */
+    .chips{ display:flex; flex-wrap:wrap; gap:10px; justify-content:center }
+    .chip{ padding:10px 16px; border-radius:999px; font-weight:700; color:#fff; box-shadow: var(--shadow); display:inline-flex; align-items:center; gap:8px }
+    .chip.purple{ background: linear-gradient(45deg, var(--purple), var(--purple-dark)) }
+    .chip.orange{ background: linear-gradient(45deg, var(--orange), var(--orange-dark)) }
+    .chip.neutral{ background: linear-gradient(45deg, #fff, #f8f6ff); color:#4b2b61; border:1px solid rgba(75,43,97,.15) }
+
+    /* Progress bars */
+    .progress{ height:12px; border-radius:999px; background:#eee }
+    .progress-bar{ background: linear-gradient(90deg, var(--purple), var(--orange)); border-radius:999px }
+
+    /* Project cards */
+    .card.project{ border:0; border-radius:20px; overflow:hidden; box-shadow: var(--shadow); transition:transform .25s, box-shadow .25s }
+    .card.project:hover{ transform: translateY(-8px); box-shadow: 0 18px 44px rgba(0,0,0,.35) }
+    .badge-tech{ background:rgba(123,44,191,.12); color:var(--purple-dark); border:1px solid rgba(123,44,191,.25) }
+
+    /* Buttons */
+    .btn-gradient{ background: linear-gradient(90deg, var(--purple), var(--orange)); border:0; color:#fff; font-weight:800; border-radius:999px; padding:10px 22px; box-shadow: 0 10px 26px rgba(123,44,191,.35) }
+    .btn-gradient:hover{ opacity:.95; transform: translateY(-2px) }
+
+    /* Footer */
+    footer{ background: linear-gradient(90deg, var(--purple-dark), var(--orange-dark)); color:#fff }
+    .social a{ color:#fff; margin:0 8px; font-size:1.35rem }
+    .social a:hover{ color:#ffe7d1 }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="py-3">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div class="brand h4 m-0">Sindhujasri <span>Thangaraja</span></div>
+      <nav class="nav">
+        <a class="nav-link" href="file:///C:/Users/sneha/Desktop/portfolio.html#about">About</a>
+        <a class="nav-link" href="file:///C:/Users/sneha/Desktop/portfolio.html#skills">Skills</a>
+        <a class="nav-link" href="file:///C:/Users/sneha/Desktop/portfolio.html#technical">Technical</a>
+        <a class="nav-link" href="file:///C:/Users/sneha/Desktop/portfolio.html#transferable">Transferable</a>
+        <a class="nav-link" href="file:///C:/Users/sneha/Desktop/portfolio.html#languages">Languages</a>
+        <a class="nav-link" href="file:///C:/Users/sneha/Desktop/portfolio.html#projects">Projects</a>
+        <a class="nav-link" href="file:///C:/Users/sneha/Desktop/portfolio.html#hobbies">Hobbies</a>
+        <a class="nav-link" href="file:///C:/Users/sneha/Desktop/portfolio.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- About -->
+    <section id="about">
+      <div class="container">
+        <div class="glass text-center">
+          <img src="https://via.placeholder.com/180" class="avatar mb-3" alt="Profile Picture">
+          <h2 class="section-title">About Me</h2>
+          <p class="section-sub">B.Sc. Statistics (First Year) � Aspiring Data Analyst</p>
+          <p class="mb-1">Hello! I'm <strong>Sindhujasri Thangaraja</strong>. I completed schooling at <strong>St. Theresa Girls Higher Secondary School, Pallavaram</strong>.</p>
+          <p class="mb-0">I am currently pursuing <strong>B.Sc. Statistics</strong> at <strong>Shrimathi Devkunvar Nanalal Bhatt Vaishnav College for Women, Chrompet</strong>. I love data, colourful design, cricket, vegetarian food, music, and exploring the world.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <div class="container">
+        <div class="glass">
+          <h2 class="section-title">Skills</h2>
+          <div class="row g-4">
+            <div class="col-md-6">
+              <label class="fw-semibold">Data Analysis</label>
+              <div class="progress mb-3"><div class="progress-bar" style="width:90%"></div></div>
+              <label class="fw-semibold">Statistical Reasoning</label>
+              <div class="progress mb-3"><div class="progress-bar" style="width:85%"></div></div>
+              <label class="fw-semibold">Critical Thinking</label>
+              <div class="progress mb-3"><div class="progress-bar" style="width:80%"></div></div>
+            </div>
+            <div class="col-md-6">
+              <label class="fw-semibold">Problem Solving</label>
+              <div class="progress mb-3"><div class="progress-bar" style="width:85%"></div></div>
+              <label class="fw-semibold">Communication</label>
+              <div class="progress mb-3"><div class="progress-bar" style="width:75%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section id="technical">
+      <div class="container">
+        <div class="glass text-center">
+          <h2 class="section-title">Technical Skills</h2>
+          <div class="chips">
+            <span class="chip purple"><i class="bi bi-code-slash"></i> Programming</span>
+            <span class="chip orange"><i class="bi bi-bar-chart"></i> Data Visualization</span>
+            <span class="chip purple"><i class="bi bi-ui-checks-grid"></i> Statistical Software</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Transferable Skills -->
+    <section id="transferable">
+      <div class="container">
+        <div class="glass text-center">
+          <h2 class="section-title">Transferable Skills</h2>
+          <div class="chips">
+            <span class="chip orange"><i class="bi bi-lightbulb"></i> Critical Thinking</span>
+            <span class="chip purple"><i class="bi bi-stars"></i> Creativity</span>
+            <span class="chip orange"><i class="bi bi-people"></i> Leadership</span>
+            <span class="chip purple"><i class="bi bi-search"></i> Attention to Details</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Languages -->
+    <section id="languages">
+      <div class="container">
+        <div class="glass text-center">
+          <h2 class="section-title">Known Languages</h2>
+          <div class="chips">
+            <span class="chip purple"><i class="bi bi-chat-dots"></i> Tamil</span>
+            <span class="chip orange"><i class="bi bi-chat-dots"></i> English</span>
+            <span class="chip purple"><i class="bi bi-chat-dots"></i> Malayalam</span>
+            <span class="chip orange"><i class="bi bi-chat-dots"></i> Telugu</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card project h-100">
+              <img src="https://via.placeholder.com/600x320" class="card-img-top" alt="Project 1">
+              <div class="card-body">
+                <h5 class="fw-bold">Project One</h5>
+                <span class="badge badge-tech rounded-pill mb-2">Web</span>
+                <p class="mb-3">A stylish web app built with HTML, CSS, and JS.</p>
+                <a href="file:///C:/Users/sneha/Desktop/portfolio.html#" class="btn btn-gradient btn-sm">View</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card project h-100">
+              <img src="https://via.placeholder.com/600x320" class="card-img-top" alt="Project 2">
+              <div class="card-body">
+                <h5 class="fw-bold">Project Two</h5>
+                <span class="badge badge-tech rounded-pill mb-2">Data</span>
+                <p class="mb-3">Data analysis project using Python &amp; Pandas.</p>
+                <a href="file:///C:/Users/sneha/Desktop/portfolio.html#" class="btn btn-gradient btn-sm">View</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card project h-100">
+              <img src="https://via.placeholder.com/600x320" class="card-img-top" alt="Project 3">
+              <div class="card-body">
+                <h5 class="fw-bold">Project Three</h5>
+                <span class="badge badge-tech rounded-pill mb-2">Portfolio</span>
+                <p class="mb-3">A responsive, colourful portfolio website.</p>
+                <a href="file:///C:/Users/sneha/Desktop/portfolio.html#" class="btn btn-gradient btn-sm">View</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hobbies -->
+    <section id="hobbies">
+      <div class="container">
+        <div class="glass">
+          <h2 class="section-title text-center">Hobbies</h2>
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="card project h-100 text-center">
+                <div class="p-3"><i class="bi bi-trophy display-6" style="color:var(--orange)"></i></div>
+                <div class="card-body">
+                  <h5 class="fw-bold">Cricket</h5>
+                  <p>I like to watch cricket because I was inspired by MS Dhoni.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card project h-100 text-center">
+                <div class="p-3"><i class="bi bi-egg-fried display-6" style="color:var(--purple)"></i></div>
+                <div class="card-body">
+                  <h5 class="fw-bold">Vegetarian Food</h5>
+                  <p>I enjoy different flavoured vegetarian dishes.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card project h-100 text-center">
+                <div class="p-3"><i class="bi bi-globe display-6" style="color:var(--orange)"></i></div>
+                <div class="card-body">
+                  <h5 class="fw-bold">Exploring the World</h5>
+                  <p>I love to explore new places and cultures.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="container">
+        <div class="glass text-center">
+          <h2 class="section-title">Contact Me</h2>
+          <p class="section-sub">Feel free to reach out!</p>
+          <div class="row justify-content-center">
+            <div class="col-md-7">
+              <div class="p-3 mb-3" style="background:#fff; border-radius:16px; box-shadow: var(--shadow)">
+                <p class="mb-2"><strong>Name:</strong> Sindhujasri Thangaraja</p>
+                <p class="mb-2"><strong>Phone:</strong> <a href="tel:9866690456">9866690456</a></p>
+                <p class="mb-0"><strong>Email:</strong> <a href="mailto:sindhujathangaraja@123gmail.com">sindhujathangaraja@123gmail.com</a></p>
+              </div>
+              <form class="text-start">
+                <div class="mb-3">
+                  <label class="form-label">Your Name</label>
+                  <input type="text" class="form-control" required="">
+                </div>
+                <div class="mb-3">
+                  <label class="form-label">Your Email</label>
+                  <input type="email" class="form-control" required="">
+                </div>
+                <div class="mb-3">
+                  <label class="form-label">Message</label>
+                  <textarea class="form-control" rows="4" required=""></textarea>
+                </div>
+                <button class="btn btn-gradient w-100" type="submit">Send</button>
+              </form>
+              <div class="social mt-3">
+                <a href="file:///C:/Users/sneha/Desktop/portfolio.html#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                <a href="file:///C:/Users/sneha/Desktop/portfolio.html#" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                <a href="file:///C:/Users/sneha/Desktop/portfolio.html#" aria-label="Email"><i class="bi bi-envelope"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-3 text-center">
+    <div class="container">
+      <small>© 2025 Sindhujasri Thangaraja � All Rights Reserved</small>
+    </div>
+  </footer>
+
+  <script src="./Sindhujasri Thangaraja _ Portfolio_files/bootstrap.bundle.min.js.download"></script>
+
+
+</body></html>
